@@ -7,7 +7,7 @@
 - Windows 8 Enterprise Evaluation (x86) 버전 6.3 (빌드 9600) 사용불가
 - Windows 10 버전 1607 (x64) (OS 빌드 14393.0)
 - Windows 10 버전 1607 (x64) (OS 빌드 14393. 1480)
-- 기타 x86 운영체제
+- 기타 x86 운영체제 사용불가
 
 ## v 1.0.5
 - 이미지 다운로드 완료 메시지 박스 (Windows)
