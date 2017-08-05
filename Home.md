@@ -2,8 +2,17 @@
 
 ## 테스트
 - macOS Sierra 버전 10.12.6
+- Windows 7 Enterprise (x86) 버전 6.1 (빌드 7601 : Service Pack 1) 사용불가
 - Windows 7 Ultimate K (x64) 버전 6.1 (빌드 7601 : Service Pack 1)
+- Windows 8 Enterprise Evaluation (x86) 버전 6.3 (빌드 9600) 사용불가
 - Windows 10 버전 1607 (x64) (OS 빌드 14393.0)
+- Windows 10 버전 1607 (x64) (OS 빌드 14393. 1480)
+- 기타 x86 운영체제
+
+## v 1.0.5
+- 이미지 다운로드 완료 메시지 박스 (Windows)
+- 숨겨진 트로피 카운팅 수정
+- 트로피 메인 정보 "(트로피 원제목)" 추가
 
 ## v 1.0.4
 - DLC 변환 추가
